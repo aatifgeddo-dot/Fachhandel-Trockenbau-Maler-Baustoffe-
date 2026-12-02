@@ -20,6 +20,7 @@ Wir beliefern Handwerker, Trockenbauer und Heimwerker mit zertifizierten Qualit�
 ---
 
 ## 🧮 Integrierte Rechner-Funktionen
+
 Die Plattform verfügt über smarte Rechner-Tools (wie in der Web-Anwendung zu sehen), um Materialbestellungen zu automatisieren:
 1. **Plattenberechnung:** Ermittlung der benötigten Gipsplattenanzahl inklusive Verschnittfaktor.
 2. **Spachtelmasse-Rechner:** Exakte Kalkulation des Materialbedarfs für Fugen und Flächen basierend auf der Quadratmeteranzahl.
