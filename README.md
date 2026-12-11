@@ -49,6 +49,7 @@ Für geschäftliche Anfragen, Bestellungen oder technischen Support stehen wir I
  
  <a href="impressum.html">Impressum</a>
  <a href="datenschutz.html">Datenschutzerklärung</a>
+ 
  </p>
  </footer>
  
