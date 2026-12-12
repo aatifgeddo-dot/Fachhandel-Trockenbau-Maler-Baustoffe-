@@ -41,6 +41,8 @@ Für geschäftliche Anfragen, Bestellungen oder technischen Support stehen wir I
   Deutschland  
 
 ---
+## Lizenz (License)
+- Dieses Projekt steht unter der **GPL-2.0 License** Lizenz [License](License) file für details
 ## Technische Hinweis (Entwicklung)
 * Hauptdatei: index.html
 </footer>
