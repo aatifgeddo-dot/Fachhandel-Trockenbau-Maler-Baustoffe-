@@ -44,7 +44,7 @@ Für geschäftliche Anfragen, Bestellungen oder technischen Support stehen wir I
 
 ## Lizenz (License)
 
-- Dieses Projekt steht unter der **GPL-2.0 License** Lizenz [License](License) file für details
+- Dieses Projekt steht unter der **GPL-2.0-License** Lizenz [License](License) file für details
 
 ## Technische Hinweis (Entwicklung)
 
