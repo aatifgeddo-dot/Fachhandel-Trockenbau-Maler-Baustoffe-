@@ -186,12 +186,7 @@ Materialberechnung	material_calculations
 RENASS TROCKENBAU – BAUSTOFFE SHOP
 
 Baustoffe | Trockenbau | Innenausbau
-ibrahim adam
-	
-06:51 (0 minutes ago)
-	
-	
-to me
+
 RENASS TROCKENBAU – BAUSTOFFE SHOP
 MySQL Database – Datenbankverwaltung
 
