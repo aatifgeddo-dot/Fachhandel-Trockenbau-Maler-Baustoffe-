@@ -132,5 +132,6 @@ function sendOrder(){if(!cart.length){alert("Der Warenkorb ist leer.");return}le
 function sendContact(){let n=document.getElementById("customer").value.trim(),m=document.getElementById("message").value.trim();if(!n||!m){alert("Bitte Name und Nachricht eingeben.");return}location.href="mailto:?subject=Kontaktanfrage%20RENASS%20TROCKENBAU&body="+encodeURIComponent("Name: "+n+"\n\n"+m)}
 renderProducts();renderCart();
 </script>
+  
 </body>
 </html>
