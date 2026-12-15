@@ -1,2 +1,73 @@
+ibrahim adam
+	
+16:53 (0 minutes ago)
+	
+	
+to me
+// Fetch and parse the SQL file from the data folder
+async function loadProductsFromSQL() {
+  const container = document.getElementById("products-container");
+
+  try {
+    const response = await fetch("data/fachhandel_baustoffe");
+    if (!response.ok) {
+      throw new Error(`HTTP error! status: ${response.status}`);
+    }
+
+    const sqlText = await response.text();
+    const products = parseSQLInserts(sqlText);
+    displayProducts(products);
+  } catch (error) {
+    console.error("Failed to load SQL data:", error);
+    container.innerHTML = "<p>Error loading products data.</p>";
+  }
+}
+
+// Extract product rows from INSERT INTO VALUES(...) blocks
+function parseSQLInserts(sql) {
+  const products = [];
+  const valuesMatch = sql.match(/VALUES\s*([\s\S]+?);/i);
+  if (!valuesMatch) return products;
+
+  const rowRegex = /\(\s*'([^']+)'\s*,\s*'([^']+)'\s*,\s*'([^']+)'\s*,\s*([\d.]+)\s*,\s*(\d+)\s*,\s*'([^']+)'\s*\)/g;
+  let match;
+  let id = 1;
+
+  while ((match = rowRegex.exec(valuesMatch[1])) !== null) {
+    products.push({
+      product_id: id++,
+      product_name: match[1],
+      category: match[2],
+      description: match[3],
+      price_eur: parseFloat(match[4]),
+      stock_quantity: parseInt(match[5], 10),
+      unit: match[6]
+    });
+  }
+
+  return products;
+}
+
+// Render parsed products into the HTML container
+function displayProducts(productList) {
+  const container = document.getElementById("products-container");
+  container.innerHTML = "";
+
+  productList.forEach(product => {
+    const card = `
+      <div class="product-card" style="border: 1px solid #ccc; padding: 15px; margin: 10px; border-radius: 8px;">
+        <span style="background: #eee; padding: 3px 8px; border-radius: 4px; font-size: 12px;">${product.category}</span>
+        <h3>${product.product_name}</h3>
+        <p>${product.description}</p>
+        <p><strong>Preis:</strong> ${product.price_eur.toFixed(2)} € / ${product.unit}</p>
+        <p><strong>Lagerbestand:</strong> ${product.stock_quantity} ${product.unit}</p>
+      </div>
+    `;
+    container.innerHTML += card;
+  });
+}
+
+document.addEventListener("DOMContentLoaded", loadProductsFromSQL);
+
 
 
